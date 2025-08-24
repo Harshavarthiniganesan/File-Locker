@@ -1,0 +1,9 @@
+Postgre Code:
+Create database filelocker;
+CREATE TABLE encrptdatastore (
+
+    file_id VARCHAR(255) NOT NULL,      File ID entered by user
+    encrypted_content TEXT NOT NULL,     Encrypted file content
+    password_hash VARCHAR(255) NOT NULL, Hashed password (SHA256)
+    created_at TIMESTAMP DEFAULT NOW()   Timestamp of insertion
+);
